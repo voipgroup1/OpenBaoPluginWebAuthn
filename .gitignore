@@ -1,0 +1,12 @@
+# 编译产物（源码仓库不含二进制，部署时自行 go build）
+/OpenBaoPluginWebAuthn
+/bin/
+/deploy/e2e/e2e
+
+# Go 测试产物
+*.test
+*.out
+
+# 日志与临时文件
+*.log
+*.tmp
